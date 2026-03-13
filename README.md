@@ -54,3 +54,22 @@ I am using <a href="https://github.com/marcelotduarte/cx_Freeze/tree/main">cx_Fr
 ### GUI 
 <a href="#"><img src="https://github.com/SamirPaulb/real-time-voice-translator/assets/77569653/f96a4115-a88f-4096-9a00-954b8527d872" alt="App GUI"></a>
 
+## Overall Architecture
+
+The application follows a simple voice translation pipeline:
+
+User speaks  
+    ↓  
+SpeechRecognition captures microphone audio  
+    ↓  
+Speech is converted to text using Google Speech API  
+    ↓  
+Text is translated using GoogleTranslator (deep-translator)  
+    ↓  
+Translated text is converted to speech using gTTS  
+    ↓  
+An MP3 file is generated  
+    ↓  
+playsound plays the translated audio  
+    ↓  
+User hears the translated voice
