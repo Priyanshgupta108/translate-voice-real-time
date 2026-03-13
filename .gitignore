@@ -1,1 +1,6 @@
 .env
+build/
+dist/
+history.txt
+__pycache__/
+*.pyc
